@@ -11,9 +11,9 @@ TagManager:
   - 
   - Water
   - UI
-  - 
-  - 
-  - 
+  - Ground
+  - Climbing
+  - Bouncing
   - 
   - 
   - 
@@ -47,11 +47,14 @@ TagManager:
   - name: Water
     uniqueID: 1682101721
     locked: 0
-  - name: Player
-    uniqueID: 686039891
-    locked: 0
   - name: Platforms
     uniqueID: 3023022691
+    locked: 0
+  - name: Climbing
+    uniqueID: 306517179
+    locked: 0
+  - name: Player
+    uniqueID: 686039891
     locked: 0
   m_RenderingLayers:
   - Default

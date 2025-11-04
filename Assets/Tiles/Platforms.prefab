@@ -392,6 +392,26 @@ Tilemap:
       m_TileObjectToInstantiateIndex: 65535
       dummyAlignment: 0
       m_AllTileFlags: 1073741826
+  - first: {x: -4, y: 1, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 32
+      m_TileSpriteIndex: 31
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: -2, y: 1, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 31
+      m_TileSpriteIndex: 30
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
   m_AnimatedTiles: {}
   m_TileAssetArray:
   - m_RefCount: 2
@@ -456,6 +476,10 @@ Tilemap:
     m_Data: {fileID: 11400000, guid: c1df6b9fe32c9144ea0703c2c079e4cb, type: 2}
   - m_RefCount: 1
     m_Data: {fileID: 11400000, guid: 95f6101141c8ce144be41b1c97c85bc5, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: d00efdb429894204bb6b524f0cd325e8, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: 14336010b5a722b4f9b7481a7865501a, type: 2}
   m_TileSpriteArray:
   - m_RefCount: 2
     m_Data: {fileID: -2464266514383608195, guid: fe13e8259f8ec2347a199de1fb73a87a, type: 3}
@@ -517,8 +541,12 @@ Tilemap:
     m_Data: {fileID: -24818387, guid: fe13e8259f8ec2347a199de1fb73a87a, type: 3}
   - m_RefCount: 1
     m_Data: {fileID: 2086427241, guid: fe13e8259f8ec2347a199de1fb73a87a, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: 21300000, guid: 8438eb8e8c552f94b9a4ce4f8d484be8, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: 4605254852983653042, guid: e5d1f275e41c08647a3b190e21a19425, type: 3}
   m_TileMatrixArray:
-  - m_RefCount: 31
+  - m_RefCount: 33
     m_Data:
       e00: 1
       e01: 0
@@ -555,7 +583,7 @@ Tilemap:
       e32: 0
       e33: 1
   m_TileColorArray:
-  - m_RefCount: 35
+  - m_RefCount: 37
     m_Data: {r: 1, g: 1, b: 1, a: 1}
   m_TileObjectToInstantiateArray: []
   m_AnimationFrameRate: 1
@@ -681,7 +709,7 @@ Grid:
   m_CellGap: {x: 0, y: 0, z: 0}
   m_CellLayout: 0
   m_CellSwizzle: 0
---- !u!114 &4986083134726282604
+--- !u!114 &6293347277234609014
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
