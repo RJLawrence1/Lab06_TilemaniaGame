@@ -14,8 +14,8 @@ TagManager:
   - Ground
   - Climbing
   - Bouncing
-  - 
-  - 
+  - Enemy
+  - Player
   - 
   - 
   - 
@@ -52,6 +52,9 @@ TagManager:
     locked: 0
   - name: Climbing
     uniqueID: 306517179
+    locked: 0
+  - name: Enemy
+    uniqueID: 2653462019
     locked: 0
   - name: Player
     uniqueID: 686039891
